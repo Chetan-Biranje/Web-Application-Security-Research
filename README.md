@@ -18,3 +18,8 @@ Retrospective research summary prepared with AI assistance. The original impleme
 ## Reproducibility
 
 - [Research protocol](docs/REPRODUCIBILITY.md)
+
+- [New synthetic Python lab](labs/test_synthetic_lab.py)
+- [CI workflow](.github/workflows/lab-tests.yml)
+
+Run locally: `python -m unittest discover -s labs -p "test_*.py" -v`. This is a new AI-assisted educational example, not recovered historical code. Test outcomes remain unverified.
