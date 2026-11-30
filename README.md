@@ -14,3 +14,7 @@ Retrospective research summary prepared with AI assistance. The original impleme
 
 - [Technical analysis and remediation](docs/RESEARCH.md)
 - [Responsible disclosure](SECURITY.md)
+
+## Reproducibility
+
+- [Research protocol](docs/REPRODUCIBILITY.md)
