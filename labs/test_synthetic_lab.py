@@ -2,6 +2,7 @@
 import html
 import unittest
 
+
 def render_text(value):
     if not isinstance(value, str):
         raise TypeError("text required")
