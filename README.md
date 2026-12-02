@@ -13,6 +13,7 @@ Retrospective research summary prepared with AI assistance. The original impleme
 ## Documentation
 
 - [Technical analysis and remediation](docs/RESEARCH.md)
+- [CORS findings](docs/CORS-WHEN-IT-IS-A-FINDING.md)
 - [Responsible disclosure](SECURITY.md)
 
 ## Reproducibility
@@ -20,6 +21,7 @@ Retrospective research summary prepared with AI assistance. The original impleme
 - [Research protocol](docs/REPRODUCIBILITY.md)
 
 - [New synthetic Python lab](labs/test_synthetic_lab.py)
+- [Lab: CORS findings](labs/test_cors_policy.py)
 - [CI workflow](.github/workflows/lab-tests.yml)
 
 Run locally: `python -m unittest discover -s labs -p "test_*.py" -v`. This is a new AI-assisted educational example, not recovered historical code. Test outcomes remain unverified.
