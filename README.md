@@ -34,3 +34,7 @@ Retrospective research summary prepared with AI assistance. The original impleme
 - [CI workflow](.github/workflows/lab-tests.yml)
 
 Run locally: `python -m unittest discover -s labs -p "test_*.py" -v`. This is a new AI-assisted educational example, not recovered historical code. Test outcomes remain unverified.
+
+## First contribution
+
+Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/Web-Application-Security-Research/issues/3). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
