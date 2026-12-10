@@ -38,3 +38,7 @@ Run locally: `python -m unittest discover -s labs -p "test_*.py" -v`. This is a 
 ## First contribution
 
 Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/Web-Application-Security-Research/issues/3). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
+
+## AI assistance
+
+AI tools may assist with work in this repository. Contributors should review and verify AI-assisted changes before submitting them.
